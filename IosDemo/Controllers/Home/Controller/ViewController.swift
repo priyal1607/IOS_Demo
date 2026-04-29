@@ -36,6 +36,10 @@ class ViewController: UIViewController {
         tblView.register(nib2, forCellReuseIdentifier: "ViewMore")
         
     }
+    
+    internal override func addChild(_ childController: UIViewController) {
+        
+    }
 }
 
 extension ViewController : UITableViewDelegate, UITableViewDataSource {
